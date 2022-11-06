@@ -3,7 +3,7 @@ Welcome to the sr_stacker wiki!
 this is a single image of saturn . I took 250 images with 200ms shutter time . I used modified binoculars with one of the eye-pieces replaced by the raspi pi hq camera .
 ![saturn_single_picture](https://user-images.githubusercontent.com/113038299/200122462-822da651-e579-4ea4-bcc3-ff6149931a42.png)
 
-after registering with select_star . I used "drizzle -zoom 4 -square 2 register_g1.txt" to create th9s image
+after registering with select_star . I used "drizzle -zoom 4 -square 2 register_g1.txt" to create this image
 
 ![saturn_drizzled_with_zoom4](https://user-images.githubusercontent.com/113038299/200122473-45a64fe1-7799-49e7-a058-8a4514d0f2c4.png)
 
