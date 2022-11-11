@@ -11,5 +11,12 @@ then I created a point spread function from a moon of saturn using select_star .
 
 ![saturn_with_deconvolution](https://user-images.githubusercontent.com/113038299/200122495-2e32cd08-15ff-4624-b9fb-a20d731b9d6e.png)
 here a picture of the moon . ( improved with conjugate gradient method )
-![moon_20210617_2214_cg](https://user-images.githubusercontent.com/113038299/200163889-e6de9ed3-79c0-4f6a-90b0-1d27ca7ed65b.png)
+
+
+![moon_20210617_2214_cg](https://user-images.githubusercontent.com/113038299/200163889-e6de9ed3-79c0-4f6a-90b0-1d27ca7
+![saturn3](https://user-images.githubusercontent.com/113038299/201395191-28d46d56-b025-496b-9213-c353009d6869.png)
+ed65b.png)
+
+![saturn2](https://user-images.githubusercontent.com/113038299/201395235-8da02c9f-dfc4-4146-8f70-5a6075fba701.png)
+
 
