@@ -1,9 +1,27 @@
 Welcome to the sr_stacker wiki!
 
+1. converting the raspi raw images to pgm
+   read_raw *.raw
+   it will output out_%06_r1.pgm , out_%06d_g1.pgm , out_%06_g2.pgm , out_%06_b1.pgm .
+   
 this is a single image of saturn . I took 250 images with 200ms shutter time . I used modified binoculars with one of the eye-pieces replaced by the raspi pi hq camera .
 ![saturn_single_picture](https://user-images.githubusercontent.com/113038299/200122462-822da651-e579-4ea4-bcc3-ff6149931a42.png)
 
-after registering with select_star . I used "drizzle -zoom 4 -square 2 register_g1.txt" to create this image
+2.  registering with select_star .
+   select_star -ref out_000000_g1.pgm
+   select a point with the left mouse button .
+   now there is a rectangle . you cam change the size with plus or minus on the numpad .
+   press r to register the images .
+    it will output out_000000_register_g1.txt
+   this contains the positions and the difference of the sum images in frequency domain ( absolute values )
+   you can also display the image with a different blacklevel .
+   select some region and press b
+   to make the image brighter or darker press plus or minus ( not numpad )
+
+3. drizzle
+   compute a larger image from many low resolution images
+
+ I used "drizzle -zoom 4 -square 2 register_g1.txt" to create this image
 
 ![saturn_drizzled_with_zoom4](https://user-images.githubusercontent.com/113038299/200122473-45a64fe1-7799-49e7-a058-8a4514d0f2c4.png)
 
